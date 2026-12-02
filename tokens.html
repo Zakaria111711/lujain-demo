@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LUJAIN design tokens</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="tokens-preview.css">
+</head>
+<body class="tp">
+<header class="tp-head"><div class="tp-wrap">
+  <p class="tp-label">Design system / review page</p>
+  <h1 class="tp-title"><span lang="ar" dir="rtl">لُجين</span> <span class="a" style="font-family:var(--font-en-display);font-weight:var(--fw-regular)">LUJAIN</span></h1>
+  <p class="tp-lead">Warm white, soft sand, ink text and one deep sage accent. Every page of the template draws only from <code>tokens.css</code>; nothing on this page is hard-coded. Source: <code>references/clinic/ANALYSIS-CLINIC.md</code> R1 to R8.</p>
+</div></header>
+
+<section class="tp-sec tp-sec-sand" id="colour"><div class="tp-wrap">
+  <h2 class="tp-h2" style="font-family:var(--font-en-display);font-weight:var(--fw-regular)">Colour</h2>
+  <div class="sw-row"><figure class="sw"><div class="sw-chip c-bg"></div><figcaption><strong>--bg</strong><span>#FBF8F4</span><span>page 60 %</span></figcaption></figure><figure class="sw"><div class="sw-chip c-sand"></div><figcaption><strong>--bg-sand</strong><span>#F1E9DF</span><span>alternate sections</span></figcaption></figure><figure class="sw"><div class="sw-chip c-surface"></div><figcaption><strong>--surface</strong><span>#FFFFFF</span><span>cards only</span></figcaption></figure><figure class="sw"><div class="sw-chip c-text"></div><figcaption><strong>--text</strong><span>#1D2623</span><span>text, headings, ink band, footer</span></figcaption></figure><figure class="sw"><div class="sw-chip c-muted"></div><figcaption><strong>--text-muted</strong><span>#5B635F</span><span>secondary text 5.84:1</span></figcaption></figure><figure class="sw"><div class="sw-chip c-accent"></div><figcaption><strong>--accent</strong><span>#2D5B4D</span><span>the ONE accent 7.31:1</span></figcaption></figure><figure class="sw"><div class="sw-chip c-hover"></div><figcaption><strong>--accent-hover</strong><span>#244A3E</span><span>button hover</span></figcaption></figure><figure class="sw"><div class="sw-chip c-onink"></div><figcaption><strong>--on-ink-accent</strong><span>#E3EAE1</span><span>ONLY on ink bands 12.65:1</span></figcaption></figure><figure class="sw"><div class="sw-chip c-dm"></div><figcaption><strong>--on-dark-muted</strong><span>#B9C3BE</span><span>secondary on ink 8.58:1</span></figcaption></figure><figure class="sw"><div class="sw-chip c-line"></div><figcaption><strong>--line</strong><span>#E3DDD3</span><span>hairlines</span></figcaption></figure><figure class="sw"><div class="sw-chip c-wa"></div><figcaption><strong>--whatsapp</strong><span>#25D366</span><span>floating WhatsApp circle only</span></figcaption></figure></div>
+  <p class="tp-note">Backgrounds are only --bg, --bg-sand and ink. Accent text on --bg 7.31:1; on ink the accent is NEVER used (2.01:1), the pale sage --on-ink-accent is used instead. No gradients, no scrim, no blue or purple.</p>
+</div></section>
+
+<section class="tp-sec" id="type"><div class="tp-wrap">
+  <h2 class="tp-h2" style="font-family:var(--font-en-display);font-weight:var(--fw-regular)">Type: four families</h2>
+  <div class="fam">
+    <div class="fam-card"><p class="tp-label">Arabic display / Readex Pro 500 + 700</p><p class="f-ard w700" lang="ar" dir="rtl">ليزر وعناية بالبشرة بإيد طبيبة</p><p class="f-ard w500" lang="ar" dir="rtl">الشهباء، حلب</p></div>
+    <div class="fam-card"><p class="tp-label">Arabic text / IBM Plex Sans Arabic 400 / 500 / 600</p><p class="f-art w400" lang="ar" dir="rtl">الجلسة بتاخد 20 دقيقة وبتكون عند طبيبة أو فنية مدرّبة.</p><p class="f-art w500" lang="ar" dir="rtl">السبت إلى الخميس، 10 صباحاً إلى 7 مساءً.</p><p class="f-art w600" lang="ar" dir="rtl">احجزي استشارتك عالواتساب</p></div>
+    <div class="fam-card"><p class="tp-label">English display / Playfair Display 400 + 700</p><p class="f-end w400" lang="en">Laser and skin care by a doctor</p><p class="f-end w700" lang="en">Al-Shahba, Aleppo</p></div>
+    <div class="fam-card"><p class="tp-label">English text / Inter 400 / 500 / 600</p><p class="f-ent w400" lang="en">A face session takes about 20 minutes.</p><p class="f-ent w500" lang="en">Saturday to Thursday, 10:00 to 19:00.</p><p class="f-ent w600" lang="en">Book your consultation on WhatsApp</p></div>
+  </div>
+  <p class="tp-note">The highlighted word of a headline uses the same family and weight as the headline, only in the accent colour. Arabic: no letter-spacing, no uppercase. No decorative or calligraphic face.</p>
+</div></section>
+
+<section class="tp-sec tp-sec-sand" id="scale"><div class="tp-wrap">
+  <h2 class="tp-h2" style="font-family:var(--font-en-display);font-weight:var(--fw-regular)">Type scale <span id="vw" class="tp-note"></span></h2>
+  <div class="sc"><code>--fs-display</code><div class="sc-ar s-disp" lang="ar" dir="rtl">لجين لعنايتك<i></i></div><div class="sc-en s-disp" lang="en" dir="ltr">Lujain care</div></div><div class="sc"><code>--fs-h2</code><div class="sc-ar s-h2" lang="ar" dir="rtl">الخدمات<i></i></div><div class="sc-en s-h2" lang="en" dir="ltr">Services</div></div><div class="sc"><code>--fs-number</code><div class="sc-ar s-num" lang="ar" dir="rtl">1200+<i></i></div><div class="sc-en s-num" lang="en" dir="ltr">1,200+</div></div><div class="sc"><code>--fs-h3</code><div class="sc-ar s-h3" lang="ar" dir="rtl">إزالة الشعر بالليزر<i></i></div><div class="sc-en s-h3" lang="en" dir="ltr">Laser hair removal</div></div><div class="sc"><code>--fs-lead</code><div class="sc-ar s-lead" lang="ar" dir="rtl">الاستشارة 10$ وبتنخصم من الجلسة<i></i></div><div class="sc-en s-lead" lang="en" dir="ltr">The consultation is $10 and is deducted from the session</div></div><div class="sc"><code>--fs-body</code><div class="sc-ar s-body" lang="ar" dir="rtl">الجلسة بتاخد 20 دقيقة للوجه<i></i></div><div class="sc-en s-body" lang="en" dir="ltr">A face session takes 20 minutes</div></div><div class="sc"><code>--fs-eyebrow</code><div class="sc-ar s-eye" lang="ar" dir="rtl">الشهباء، حلب<i></i></div><div class="sc-en s-eye" lang="en" dir="ltr">Al-Shahba, Aleppo</div></div><div class="sc"><code>--fs-small</code><div class="sc-ar s-small" lang="ar" dir="rtl">النتائج بتختلف من شخص لشخص<i></i></div><div class="sc-en s-small" lang="en" dir="ltr">Results differ from person to person</div></div>
+  <p class="tp-note">H1 72 px at 1440 and 38 px at 390; body never under 16 px; small never under 13 px.</p>
+</div></section>
+
+<section class="tp-sec" id="space"><div class="tp-wrap">
+  <h2 class="tp-h2" style="font-family:var(--font-en-display);font-weight:var(--fw-regular)">Spacing</h2>
+  <div class="sp-row"><code>--sp-1</code><span class="sp-bar b1"></span></div><div class="sp-row"><code>--sp-2</code><span class="sp-bar b2"></span></div><div class="sp-row"><code>--sp-3</code><span class="sp-bar b3"></span></div><div class="sp-row"><code>--sp-4</code><span class="sp-bar b4"></span></div><div class="sp-row"><code>--sp-5</code><span class="sp-bar b5"></span></div><div class="sp-row"><code>--sp-6</code><span class="sp-bar b6"></span></div><div class="sp-row"><code>--sp-7</code><span class="sp-bar b7"></span></div><div class="sp-row"><code>--sp-8</code><span class="sp-bar b8"></span></div><div class="sp-row"><code>--sp-9</code><span class="sp-bar b9"></span></div><div class="sp-row"><code>--sp-10</code><span class="sp-bar b10"></span></div>
+  <p class="tp-note">Section padding <code>--section-y</code> 72 px on phones, 128 px on desktop; container 1200 px; gutter 20 / 32 px; card gap 16 / 24 px; card padding 24 / 32 px.</p>
+</div></section>
+
+<section class="tp-sec tp-sec-sand" id="shape"><div class="tp-wrap">
+  <h2 class="tp-h2" style="font-family:var(--font-en-display);font-weight:var(--fw-regular)">Shape, shadow, buttons</h2>
+  <div class="shapes">
+    <div class="card"><h3 lang="ar" dir="rtl">ليزر الوجه</h3><p lang="ar" dir="rtl">من 25$، 20 دقيقة للجلسة.</p><a class="lnk" href="#shape" lang="ar" dir="rtl">استفسري عالواتساب</a></div>
+    <div class="card"><h3 lang="en" style="font-family:var(--font-en-display);font-weight:var(--fw-regular)">Face laser</h3><p lang="en" style="font-family:var(--font-en-text)">From $25, 20 minutes a session.</p><a class="lnk" href="#shape" lang="en" style="font-family:var(--font-en-text)">Ask on WhatsApp</a></div>
+    <div class="card card-sand"><h3 lang="ar" dir="rtl">بطاقة على الرملي</h3><p lang="ar" dir="rtl">البطاقات على الخلفية الرملية تكون بيضاء.</p></div>
+  </div>
+  <div class="row" style="margin-top:var(--sp-7)"><a class="btn btn-lg" href="#shape" lang="ar" dir="rtl">احجزي استشارتك عالواتساب</a><a class="lnk" href="#shape" lang="ar" dir="rtl">شوفي الخدمات</a><span class="wa" aria-label="WhatsApp">WA</span></div>
+  <p class="tp-note">One pill for every button, 20 px radius for cards and photos, arch for hero and service photos. Hover lifts a card 4 px with a deeper shadow. One filled button per hero, the second action is a text link.</p>
+</div></section>
+
+<section class="tp-sec tp-sec-ink" id="ink"><div class="tp-wrap">
+  <h2 class="tp-h2" style="font-family:var(--font-en-display);font-weight:var(--fw-regular)">Ink band (reviews, footer)</h2>
+  <div class="dark-sample"><p class="a" lang="ar" dir="rtl">آراء الزبونات</p><p lang="ar" dir="rtl">رحت ثلاث جلسات ليزر والمواعيد كانت بوقتها.</p><hr><p class="m" lang="ar" dir="rtl">نص ثانوي على الخلفية الداكنة</p></div>
+  <p class="tp-note">Text --on-ink, secondary --on-dark-muted, highlight and icons --on-ink-accent, hairlines --line-on-ink.</p>
+</div></section>
+
+<section class="tp-sec" id="photos"><div class="tp-wrap">
+  <h2 class="tp-h2" style="font-family:var(--font-en-display);font-weight:var(--fw-regular)">Photo grade</h2>
+  <div class="photos"><figure class="arch"><img src="assets/hero.webp" alt="" width="600" height="750" loading="lazy"><figcaption>hero (arch, 4:5)</figcaption></figure><figure class="arch"><img src="assets/svc-laser.webp" alt="" width="600" height="750" loading="lazy"><figcaption>svc-laser</figcaption></figure><figure class="arch"><img src="assets/svc-facial.webp" alt="" width="600" height="750" loading="lazy"><figcaption>svc-facial</figcaption></figure><figure class="arch"><img src="assets/svc-clinic.webp" alt="" width="600" height="750" loading="lazy"><figcaption>svc-clinic</figcaption></figure><figure class=""><img src="assets/face-calm.webp" alt="" width="600" height="750" loading="lazy"><figcaption>face-calm</figcaption></figure><figure class=""><img src="assets/svc-serum.webp" alt="" width="600" height="750" loading="lazy"><figcaption>svc-serum</figcaption></figure><figure class=""><img src="assets/hands-gloved.webp" alt="" width="600" height="750" loading="lazy"><figcaption>hands-gloved</figcaption></figure><figure class=""><img src="assets/interior-lounge.webp" alt="" width="600" height="750" loading="lazy"><figcaption>interior-lounge</figcaption></figure><figure class=""><img src="assets/interior-plants.webp" alt="" width="600" height="750" loading="lazy"><figcaption>interior-plants</figcaption></figure><figure class=""><img src="assets/room.webp" alt="" width="600" height="750" loading="lazy"><figcaption>room</figcaption></figure><figure class=""><img src="assets/team.webp" alt="" width="600" height="750" loading="lazy"><figcaption>team</figcaption></figure><figure class=""><img src="assets/cream.webp" alt="" width="600" height="750" loading="lazy"><figcaption>cream</figcaption></figure></div>
+  <p class="tp-note">One grade for all (scripts/lujain-photos.sh): neutralised cast, mid-tone gamma to a bright target, saturation -10 %, warm highlights, shadows lifted (no pure black). Faces, hands, products and interiors only.</p>
+</div></section>
+<script src="tokens-preview.js" defer></script>
+</body>
+</html>
